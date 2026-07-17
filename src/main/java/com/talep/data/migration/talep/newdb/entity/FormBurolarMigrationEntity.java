@@ -1,0 +1,27 @@
+package com.talep.data.migration.talep.newdb.entity;
+
+import com.talep.data.migration.talep.newdb.entity.base.BaseEntityNew;
+import jakarta.persistence.Column;
+import jakarta.persistence.Entity;
+import jakarta.persistence.Id;
+import jakarta.persistence.Table;
+import lombok.AllArgsConstructor;
+import lombok.Getter;
+import lombok.NoArgsConstructor;
+import lombok.Setter;
+
+@Entity
+@Table(name = "BUROLAR")
+@Getter
+@Setter
+@NoArgsConstructor
+@AllArgsConstructor
+public class FormBurolarMigrationEntity extends BaseEntityNew {
+
+    @Id
+    @Column(name = "ID")
+    private Long id;
+
+    @Column(name = "NAME")
+    private String name;
+}
